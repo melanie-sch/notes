@@ -23,12 +23,12 @@ configuration:
       code: Geist Mono
     colors:
       lightMode:
-        light: "#efeadf"
-        lightgray: "#a1b3be"
-        gray: "#a1b3be"
+        light: "#f7f6f3"
+        lightgray: "#98b5c8"
+        gray: "#98b5c8"
         darkgray: "#05102f"
         dark: "#010b23"
-        secondary: "#1e3b8a"
+        secondary: "#014d93"
         tertiary: "#4d760f"
         highlight: "#8F9FA926"
         textHighlight: "#fff23688"
@@ -50,7 +50,7 @@ configuration:
     enableRSS: true
 plugins:
   - source: "@quartz-community/created-modified-date"
-    enabled: false
+    enabled: true
     options:
       defaultDateType: modified
       priority:
@@ -190,7 +190,9 @@ plugins:
       position: beforeBody
       priority: 10
   - source: "@quartz-community/content-meta"
-    enabled: false
+    enabled: true
+    options:
+      showReadingTime: false
     layout:
       position: beforeBody
       priority: 20
